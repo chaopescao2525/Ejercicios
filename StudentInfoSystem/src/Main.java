@@ -1,13 +1,34 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+import java.util.Scanner;
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+public class Main{
+    public static void main(String[]args){
+
+        Scanner nscanner = new Scanner(System.in);
+
+        System.out.println("Wie heissen Sie?: ");
+        String name = nscanner.nextLine();
+
+        System.out.println("Wie alt sind Sie?: ");
+        int alter = nscanner.nextInt();
+
+        nscanner.nextLine();
+
+        System.out.println("Geben Sie Ihre Matrikelnummer ein: ");
+        String nummer = nscanner.nextLine();
+
+        System.out.println("Geben Sie die erste Note ein: ");
+        double note1 = nscanner.nextDouble();
+
+        System.out.println("Geben Sie die zweite Note ein: ");
+        double note2 = nscanner.nextDouble();
+
+        System.out.println("Geben Sie die dritte Note ein: ");
+        double note3 = nscanner.nextDouble();
+
+        double media = (note1 + note2 + note3)/3;
+
+        System.out.println("Student: "+ name+" ("+ alter +")" +
+                "\nMatrikelnummer: "+nummer+
+                "\nDurchschnitt: "+media);
     }
 }
